@@ -1,0 +1,79 @@
+# -----------------------------
+# PYTHON BASICS
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+*.tmp
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# -----------------------------
+# VIRTUAL ENVIRONMENT
+# -----------------------------
+manim_ai_env/
+venv/
+env/
+.venv/
+
+# -----------------------------
+# DATASETS & TEMP DATA
+# -----------------------------
+cleaned_manim_dataset/
+data/
+*.arrow
+*.jsonl
+*.csv
+*.parquet
+
+# -----------------------------
+# MODEL WEIGHTS (VERY LARGE)
+# -----------------------------
+qwen2.5-coder-0.5b-*/ 
+*.safetensors
+*.bin
+*.ckpt
+checkpoint*/
+pytorch_model.bin
+tf_model.h5
+
+# -----------------------------
+# HUGGINGFACE CACHE
+# -----------------------------
+~/.cache/huggingface/
+huggingface/
+
+# -----------------------------
+# LOGS & OUTPUTS
+# -----------------------------
+*.out
+*.err
+*.log
+*.txt
+*.json
+
+# Don't ignore important text docs
+!requirements.txt
+!README.md
+!PROJECT_OVERVIEW.md
+!QUICK_START_GUIDE.md
+
+# -----------------------------
+# TEMP SCRIPTS / RUN RESULTS
+# -----------------------------
+temp_scripts/
+test_*.py
+
+# -----------------------------
+# OS / SYSTEM FILES
+# -----------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
